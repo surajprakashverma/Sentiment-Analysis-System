@@ -1,4 +1,4 @@
-# 🎭 Movie Review Sentiment Analysis System
+# 🎭 Sentiment Analysis System
 
 A Flask-based Machine Learning web application that classifies movie reviews as **Positive** or **Negative**, using **TF-IDF vectorization** combined with a **Logistic Regression (cross-validated)** classifier.
 
@@ -17,7 +17,7 @@ Users paste or write a movie review, and the app instantly predicts its sentimen
 
 **🚀 Try it live:**
 
-https://your-render-app.onrender.com
+https://sentiment-analysis-system-hl58.onrender.com
 
 > _Note: Render free-tier services may take a few seconds to wake up after inactivity._
 
